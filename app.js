@@ -26,3 +26,9 @@ let marker = L.marker([41.21357266262364, 69.21458134431924], {icon : coddyIcon}
 let marker1 = L.marker([41.21357266262364, 69.31758134431924], {icon : coddyIcon}).addTo(map)
 .bindPopup('Coddycamp Sergeli')
 .openPopup();
+
+
+
+
+
+let text = "     "
